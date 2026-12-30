@@ -16,6 +16,9 @@ updates:
     ignore:
       - dependency-name: "com.puppycrawl.tools:checkstyle"
         update-types: ["version-update:semver-major"]
+      # Tycho 5 requires Java 21 for Maven. Keep Tycho 4 updates on Java 17.
+      - dependency-name: "org.eclipse.tycho:*"
+        update-types: ["version-update:semver-major"]
     groups:
       maven-build-tools:
         patterns: ["org.apache.maven.plugins:*", "org.codehaus.mojo:*", "org.jacoco:*"]
