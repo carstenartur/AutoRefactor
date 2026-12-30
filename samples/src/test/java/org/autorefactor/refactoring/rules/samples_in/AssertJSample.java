@@ -595,14 +595,14 @@ public class AssertJSample {
     public void refactorIfOnBoolean(boolean b) {
         // Keep this comment
         if (b) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (b) {
             Fail.fail("Failure message to keep");
         }
 
         if (!b) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (!b) {
             Fail.fail("Failure message to keep");
@@ -644,14 +644,14 @@ public class AssertJSample {
     public void refactorIfPrimitiveThenFail(int i1, int i2) {
         // Keep this comment
         if (i1 != i2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i1 != i2) {
             Fail.fail("Failure message to keep");
         }
 
         if (i1 != i2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i1 != i2) {
             Fail.fail("Failure message to keep");
@@ -661,39 +661,39 @@ public class AssertJSample {
     public void refactorIfSameObjectThenFail(Object o1, Object o2) {
         // Keep this comment
         if (o1 == o2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (o1 == o2) {
             Fail.fail("Failure message to keep");
         }
         if (o1 != o2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (o1 != o2) {
             Fail.fail("Failure message to keep");
         }
 
         if (o1 == o2) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (o1 == o2) {
             Assertions.fail("Failure message to keep");
         }
         if (o1 != o2) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (o1 != o2) {
             Assertions.fail("Failure message to keep");
         }
 
         if (o1 == o2) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (o1 == o2) {
             fail("Failure message to keep");
         }
         if (o1 != o2) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (o1 != o2) {
             fail("Failure message to keep");
@@ -703,75 +703,75 @@ public class AssertJSample {
     public void refactorIfNullThenFail(Object o1) {
         // Keep this comment
         if (o1 == null) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (o1 == null) {
             Fail.fail("Failure message to keep");
         }
         if (o1 != null) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (o1 != null) {
             Fail.fail("Failure message to keep");
         }
         if (null == o1) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (null == o1) {
             Fail.fail("Failure message to keep");
         }
         if (null != o1) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (null != o1) {
             Fail.fail("Failure message to keep");
         }
 
         if (o1 == null) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (o1 == null) {
             Assertions.fail("Failure message to keep");
         }
         if (o1 != null) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (o1 != null) {
             Assertions.fail("Failure message to keep");
         }
         if (null == o1) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (null == o1) {
             Assertions.fail("Failure message to keep");
         }
         if (null != o1) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (null != o1) {
             Assertions.fail("Failure message to keep");
         }
 
         if (o1 == null) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (o1 == null) {
             fail("Failure message to keep");
         }
         if (o1 != null) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (o1 != null) {
             fail("Failure message to keep");
         }
         if (null == o1) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (null == o1) {
             fail("Failure message to keep");
         }
         if (null != o1) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (null != o1) {
             fail("Failure message to keep");
@@ -781,21 +781,21 @@ public class AssertJSample {
     public void refactorIfObjectThenFail(Object o1, Object o2) {
         // Keep this comment
         if (!o1.equals(o2)) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (!o1.equals(o2)) {
             Fail.fail("Failure message to keep");
         }
 
         if (!o1.equals(o2)) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (!o1.equals(o2)) {
             Assertions.fail("Failure message to keep");
         }
 
         if (!o1.equals(o2)) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (!o1.equals(o2)) {
             fail("Failure message to keep");
@@ -805,75 +805,75 @@ public class AssertJSample {
     public void refactorIfLiteralThenFail(int i) {
         // Keep this comment
         if (i == 42) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i == 42) {
             Fail.fail("Failure message to keep");
         }
         if (i != 42) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i != 42) {
             Fail.fail("Failure message to keep");
         }
         if (42 == i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (42 == i) {
             Fail.fail("Failure message to keep");
         }
         if (42 != i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (42 != i) {
             Fail.fail("Failure message to keep");
         }
 
         if (i == 42) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i == 42) {
             Assertions.fail("Failure message to keep");
         }
         if (i != 42) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i != 42) {
             Assertions.fail("Failure message to keep");
         }
         if (42 == i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (42 == i) {
             Assertions.fail("Failure message to keep");
         }
         if (42 != i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (42 != i) {
             Assertions.fail("Failure message to keep");
         }
 
         if (i == 42) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i == 42) {
             fail("Failure message to keep");
         }
         if (i != 42) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i != 42) {
             fail("Failure message to keep");
         }
         if (42 == i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (42 == i) {
             fail("Failure message to keep");
         }
         if (42 != i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (42 != i) {
             fail("Failure message to keep");
@@ -883,75 +883,75 @@ public class AssertJSample {
     public void refactorIfConstantThenFail(int i) {
         // Keep this comment
         if (i == FOURTYTWO) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i == FOURTYTWO) {
             Fail.fail("Failure message to keep");
         }
         if (i != FOURTYTWO) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i != FOURTYTWO) {
             Fail.fail("Failure message to keep");
         }
         if (FOURTYTWO == i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (FOURTYTWO == i) {
             Fail.fail("Failure message to keep");
         }
         if (FOURTYTWO != i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (FOURTYTWO != i) {
             Fail.fail("Failure message to keep");
         }
 
         if (i == FOURTYTWO) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i == FOURTYTWO) {
             Assertions.fail("Failure message to keep");
         }
         if (i != FOURTYTWO) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i != FOURTYTWO) {
             Assertions.fail("Failure message to keep");
         }
         if (FOURTYTWO == i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (FOURTYTWO == i) {
             Assertions.fail("Failure message to keep");
         }
         if (FOURTYTWO != i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (FOURTYTWO != i) {
             Assertions.fail("Failure message to keep");
         }
 
         if (i == FOURTYTWO) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i == FOURTYTWO) {
             fail("Failure message to keep");
         }
         if (i != FOURTYTWO) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i != FOURTYTWO) {
             fail("Failure message to keep");
         }
         if (FOURTYTWO == i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (FOURTYTWO == i) {
             fail("Failure message to keep");
         }
         if (FOURTYTWO != i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (FOURTYTWO != i) {
             fail("Failure message to keep");
@@ -961,75 +961,75 @@ public class AssertJSample {
     public void refactorIfExpectedThenFail(int i, int expected) {
         // Keep this comment
         if (i == expected) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i == expected) {
             Fail.fail("Failure message to keep");
         }
         if (i != expected) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i != expected) {
             Fail.fail("Failure message to keep");
         }
         if (expected == i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (expected == i) {
             Fail.fail("Failure message to keep");
         }
         if (expected != i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (expected != i) {
             Fail.fail("Failure message to keep");
         }
 
         if (i == expected) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i == expected) {
             Assertions.fail("Failure message to keep");
         }
         if (i != expected) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i != expected) {
             Assertions.fail("Failure message to keep");
         }
         if (expected == i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (expected == i) {
             Assertions.fail("Failure message to keep");
         }
         if (expected != i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (expected != i) {
             Assertions.fail("Failure message to keep");
         }
 
         if (i == expected) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i == expected) {
             fail("Failure message to keep");
         }
         if (i != expected) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i != expected) {
             fail("Failure message to keep");
         }
         if (expected == i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (expected == i) {
             fail("Failure message to keep");
         }
         if (expected != i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (expected != i) {
             fail("Failure message to keep");
@@ -1039,75 +1039,75 @@ public class AssertJSample {
     public void refactorIfNearlyExpectedThenFail(int i, int expectedI) {
         // Keep this comment
         if (i == expectedI) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i == expectedI) {
             Fail.fail("Failure message to keep");
         }
         if (i != expectedI) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (i != expectedI) {
             Fail.fail("Failure message to keep");
         }
         if (expectedI == i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (expectedI == i) {
             Fail.fail("Failure message to keep");
         }
         if (expectedI != i) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         }
         if (expectedI != i) {
             Fail.fail("Failure message to keep");
         }
 
         if (i == expectedI) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i == expectedI) {
             Assertions.fail("Failure message to keep");
         }
         if (i != expectedI) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (i != expectedI) {
             Assertions.fail("Failure message to keep");
         }
         if (expectedI == i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (expectedI == i) {
             Assertions.fail("Failure message to keep");
         }
         if (expectedI != i) {
-            Assertions.fail(null);
+            Assertions.fail((java.lang.String) null);
         }
         if (expectedI != i) {
             Assertions.fail("Failure message to keep");
         }
 
         if (i == expectedI) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i == expectedI) {
             fail("Failure message to keep");
         }
         if (i != expectedI) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (i != expectedI) {
             fail("Failure message to keep");
         }
         if (expectedI == i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (expectedI == i) {
             fail("Failure message to keep");
         }
         if (expectedI != i) {
-            fail(null);
+            fail((java.lang.String) null);
         }
         if (expectedI != i) {
             fail("Failure message to keep");
@@ -1116,23 +1116,23 @@ public class AssertJSample {
 
     public void doNotRefactorBecauseOfElseStatement(int i1, int i2, Object o1) {
         if (i1 == i2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
         if (o1 == null) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
         Object o2 = i2;
         if (o1 == o2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
         if (o1.equals(o2)) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }

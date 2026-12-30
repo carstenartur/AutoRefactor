@@ -35,6 +35,7 @@ import org.autorefactor.jdt.core.dom.ASTRewrite;
 import org.autorefactor.jdt.internal.corext.dom.ASTNodeFactory;
 import org.autorefactor.jdt.internal.corext.dom.ASTNodes;
 import org.autorefactor.util.Pair;
+import org.eclipse.jdt.core.dom.CastExpression;
 import org.eclipse.jdt.core.dom.Expression;
 import org.eclipse.jdt.core.dom.IfStatement;
 import org.eclipse.jdt.core.dom.MethodInvocation;
@@ -202,8 +203,7 @@ public class AssertJCleanUp extends AbstractUnitTestCleanUp {
 						|| ASTNodes.usesGivenSignature(methodInvocation, FAIL_CLASS, FAIL_METHOD, String.class.getCanonicalName())
 						|| ASTNodes.usesGivenSignature(methodInvocation, ASSERTIONS_CLASS, FAIL_METHOD, String.class.getCanonicalName(), Object[].class.getCanonicalName())
 						|| ASTNodes.usesGivenSignature(methodInvocation, FAIL_CLASS, FAIL_METHOD, String.class.getCanonicalName(), Object[].class.getCanonicalName()))) {
-			if (methodInvocation.arguments() == null
-					|| methodInvocation.arguments().size() == 1 && ASTNodes.as((Expression) methodInvocation.arguments().get(0), NullLiteral.class) != null) {
+			if (hasNullMessage(methodInvocation)) {
 				return maybeRefactorStatement(classesToUseWithImport, importsToAdd, visited, methodInvocation, false, visited.getExpression(), null, true);
 			}
 
@@ -211,6 +211,18 @@ public class AssertJCleanUp extends AbstractUnitTestCleanUp {
 		}
 
 		return true;
+	}
+
+	private boolean hasNullMessage(final MethodInvocation invocation) {
+		if (invocation.arguments().size() != 1) {
+			return false;
+		}
+
+		Expression message= (Expression) invocation.arguments().get(0);
+		CastExpression cast= ASTNodes.as(message, CastExpression.class);
+		return ASTNodes.as(message, NullLiteral.class) != null
+				|| cast != null && ASTNodes.hasType(cast, String.class.getCanonicalName())
+						&& ASTNodes.as(cast.getExpression(), NullLiteral.class) != null;
 	}
 
 	@Override
@@ -268,7 +280,8 @@ public class AssertJCleanUp extends AbstractUnitTestCleanUp {
 		MethodInvocation methodInvocation= ast.newMethodInvocation();
 		methodInvocation.setExpression(qualifiedClass);
 		methodInvocation.setName(ast.newSimpleName(FAIL_METHOD));
-		methodInvocation.arguments().add(ast.newNullLiteral());
+		// Keep the String overload even when AssertJ also offers fail(Throwable).
+		methodInvocation.arguments().add(ast.newCastExpression(ast.type(String.class.getCanonicalName()), ast.newNullLiteral()));
 		return methodInvocation;
 	}
 
