@@ -106,17 +106,17 @@ public class AssertJSample {
 
     public void refactorFailures() {
         // Keep this comment
-        Assertions.fail(null);
+        Assertions.fail((java.lang.String) null);
         Assertions.fail("Failure message to keep");
         Assertions.fail("Failure message to keep");
-        Assertions.fail(null);
+        Assertions.fail((java.lang.String) null);
         Assertions.fail("Failure message to keep");
         Assertions.fail("Failure message to keep");
 
-        fail(null);
+        fail((java.lang.String) null);
         fail("Failure message to keep");
         fail("Failure message to keep");
-        fail(null);
+        fail((java.lang.String) null);
         fail("Failure message to keep");
         fail("Failure message to keep");
     }
@@ -799,23 +799,23 @@ public class AssertJSample {
 
     public void doNotRefactorBecauseOfElseStatement(int i1, int i2, Object o1) {
         if (i1 == i2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
         if (o1 == null) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
         Object o2 = i2;
         if (o1 == o2) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
         if (o1.equals(o2)) {
-            Fail.fail(null);
+            Fail.fail((java.lang.String) null);
         } else {
             System.out.println("keep me!");
         }
