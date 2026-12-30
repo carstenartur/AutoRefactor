@@ -11,6 +11,11 @@ updates:
       default-days: 7
     schedule:
       interval: "weekly"
+    # Maven runs on Java 17. Checkstyle 13 requires Java 21 and 14 removes JavadocStyle.
+    # Migrate the build JDK and documentation checks together before lifting this limit.
+    ignore:
+      - dependency-name: "com.puppycrawl.tools:checkstyle"
+        update-types: ["version-update:semver-major"]
     groups:
       maven-build-tools:
         patterns: ["org.apache.maven.plugins:*", "org.codehaus.mojo:*", "org.jacoco:*"]
