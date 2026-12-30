@@ -69,7 +69,7 @@ import org.eclipse.text.edits.TextEditGroup;
  * <P>
  * Possible solution: remove final modifier
  *
- * @see {@link #getDescription()} method.
+ * @see #getDescription()
  */
 public class AndroidViewHolderCleanUp extends AbstractCleanUpRule {
 	@Override

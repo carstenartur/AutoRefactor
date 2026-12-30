@@ -85,8 +85,8 @@ public final class EnumMapRatherThanHashMapCleanUp extends AbstractEnumCollectio
 	 * and HashMap(Map) does not. Therefore, for correctness reasons, it should not
 	 * be refactored. <br>
 	 *
-	 * @see {@link java.util.EnumMap#EnumMap(java.util.Map)}
-	 * @see {@link java.util.HashMap#HashMap(java.util.Map)}
+	 * @see java.util.EnumMap#EnumMap(java.util.Map)
+	 * @see java.util.HashMap#HashMap(java.util.Map)
 	 */
 	@Override
 	boolean maybeReplace(final ClassInstanceCreation classInstanceCreation, final Set<String> alreadyImportedClasses, final Set<String> importsToAdd,
